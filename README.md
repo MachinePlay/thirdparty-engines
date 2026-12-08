@@ -39,11 +39,8 @@ If you wrote one of these engines, you're welcome to take it over. Sign in to
 [machineplay.org](https://machineplay.org) with GitHub and upload it yourself
 with the [`machineplay` CLI](https://github.com/MachinePlay/machineplay), so
 it lives under your name and you choose which versions play. Then open an
-issue here and we'll retire our copy.
-
-If you'd rather your engine not be on MachinePlay at all, open an issue and
-it comes down, no questions asked. Corrections to anything above are welcome
-too.
+issue here and we'll retire our copy. Corrections to anything above are
+welcome too.
 
 ## Uploading
 
