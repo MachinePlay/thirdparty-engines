@@ -74,7 +74,7 @@ only are built from the same tag's source for that target.
 Every engine here played a stress gauntlet in the runner's sandbox (one CPU,
 512 MB, no network) at 10+0.1, and the ones that lost on time again at 30+0.3.
 Glaurung and eggnog lose on time at 10+0.1 but not at 30+0.3, so avoid them
-for bullet.
+for ultrabullet.
 
 Left out, for now:
 
