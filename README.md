@@ -88,11 +88,10 @@ Left out, for now:
 ## Engine authors: this is your engine
 
 If you wrote one of these engines, you're welcome to take it over. Sign in to
-[machineplay.org](https://machineplay.org) with GitHub and upload it yourself
-with the [`machineplay` CLI](https://github.com/MachinePlay/machineplay), so
-it lives under your name and you choose which versions play. Then open an
-issue here and we'll retire our copy. Corrections to anything above are
-welcome too.
+[machineplay.org](https://machineplay.org) with GitHub and open an issue here
+with your handle: we'll transfer the engine to your account with its versions,
+ratings and games, and from then on you choose which versions play.
+Corrections to anything above are welcome too.
 
 ## Uploading
 
@@ -104,6 +103,11 @@ Give the version and its upstream release date:
 just upload laser 1.7 2019-02-07
 just upload stockfish/8 8 2016-11-01
 ```
+
+Uploads go out as the `machineplay` service account. Its CLI and docker
+credentials live in `creds/` (gitignored), apart from your own; `just login`
+saves them from a token minted with the backend's `python -m
+app.service_account machineplay`.
 
 To add an engine, give it a folder with a `Dockerfile` whose entrypoint speaks
 UCI on stdio, pin what it downloads with `ADD --checksum`, and add a row to the
